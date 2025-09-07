@@ -1,0 +1,110 @@
+Title: Bus Ticket Booking System
+1. Introduction
+The Bus Ticket Booking System is a web-based application designed to simplify the process of booking bus tickets. It enables users to register, select journey details, choose bus seats, apply discount coupons, make payments, and download e-tickets. This project is built using PHP, HTML, CSS, and MySQL, with PDF generation through TCPDF.
+
+2. Objectives
+Allow users to create and log in to their accounts.
+
+Enable users to book bus tickets by entering journey and passenger details.
+
+Provide seat selection options with dynamic pricing.
+
+Offer discounts via a coupon code.
+
+Allow users to pay and download ticket confirmation as a PDF.
+
+3. Technologies Used
+Frontend: HTML, CSS
+
+Backend: PHP
+
+Database: MySQL
+
+PDF Generation: TCPDF
+
+Server: XAMPP/WAMP (localhost)
+
+4. System Modules
+index.php: Login/Signup interface
+
+home.php: Journey date, from/to place, boarding point
+
+bus_select.php: Seat type and seat selection
+
+passenger_info.php: Passenger name, age, gender, contact
+
+payment.php: Applies coupon, shows total, mock payment
+
+confirmation.php: Displays booking summary
+
+generate_pdf.php: Generates downloadable PDF ticket
+
+config.php: Database connection file
+
+5. Database Structure
+users
+
+id
+
+name
+
+email
+
+phone
+
+password
+
+bookings
+
+id
+
+user_id
+
+journey_date
+
+from_location
+
+to_location
+
+seat_type
+
+seat_number
+
+passenger_name
+
+age
+
+gender
+
+email
+
+mobile
+
+coupon_applied
+
+amount
+
+payment_status
+
+6. Output Screens
+User Login/Signup
+
+Journey selection form
+
+Seat selection form
+
+Passenger and payment details
+
+Final confirmation with “Download PDF”
+
+7. Conclusion
+This project demonstrates the practical implementation of a real-world online ticket booking system using core web technologies. It provides an efficient way to manage bookings and generate e-tickets in PDF format.
+
+8. Future Enhancements
+Integrate Razorpay or Paytm for real payments
+
+Add admin dashboard for managing buses, schedules
+
+Send SMS or email confirmation
+
+Real-time seat availability and conflict resolution
